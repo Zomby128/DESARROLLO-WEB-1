@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carrusel de Imagenes</title>
+    <link
+      href="styles.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="carousel-container">
+        <h1>Mi galeria de Imagenes</h1>
+        <div class="carousel">
+            <div class="carousel-images">
+                <img src="https://picsum.photos/600/400?random=1" alt="Imagen 1" class="carousel-image active">
+                <img src="https://picsum.photos/600/400?random=2" alt="Imagen 2" class="carousel-image">
+                <img src="https://picsum.photos/600/400?random=3" alt="Imagen 3" class="carousel-image">
+                <img src="https://picsum.photos/600/400?random=4" alt="Imagen 4" class="carousel-image">
+                <img src="https://picsum.photos/600/400?random=5" alt="Imagen 5" class="carousel-image">
+            </div>
+            <!-- AGREGAR ESTOS BOTONES -->
+            <button class="carousel-button prev">❮</button>
+            <button class="carousel-button next">❯</button>
+        </div>
+        <!-- AGREGAR ESTO -->
+    <div class="carousel-indicators">
+        <span class="indicator active"></span>
+        <span class="indicator"></span>
+        <span class="indicator"></span>
+        <span class="indicator"></span>
+        <span class="indicator"></span>
+    </div>
+    <div class="carousel-controls">
+        <button id="playPauseBtn" class="control-button">▶️ Iniciar</button>
+        <span id="timer" class="timer">0s</span>
+        <button id="resetBtn" class="control-button">🔄 Reiniciar</button>
+        <button id="randomBtn" class="control-button">🎲 Aleatorio</button>
+    </div>
+    <p id="imageCounter" class="image-counter">Imagen 1 de 5</p>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
